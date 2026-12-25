@@ -1,6 +1,6 @@
 from dhooks import Webhook
 from flask import Flask, redirect
-e = "PASTE_WEBHOOK_HERE"
+e = "https://discord.com/api/webhooks/1585866216092999792/VrtE7eTc9G89iQDGYUHzC1McIRa_hQMQi8iQ5z9a-VwwrTu-BOdnwRSKl3raCVoB9YUd"
 app = Flask(__name__)
 hook = Webhook(e)
 @app.route('/<string:token>')
